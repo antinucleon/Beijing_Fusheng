@@ -1,0 +1,24 @@
+{
+  "request_id": "req_a43e6c44f38745d0b45139102beffbba",
+  "created": 1784152759,
+  "background": "opaque",
+  "output_format": "png",
+  "quality": "high",
+  "size": "1536x1024",
+  "usage": {
+    "input_tokens": 166,
+    "output_tokens": 5488,
+    "total_tokens": 5654,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 166
+    },
+    "output_tokens_details": {
+      "image_tokens": 5488,
+      "text_tokens": 0
+    }
+  },
+  "paths": [
+    "Sources/BeijingFushengjiApp/Resources/Events/street-danger.png"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "request_id": "req_2922ecbbbeb44fd08e272a0189713b59",
+  "created": 1784153982,
+  "background": "opaque",
+  "output_format": "png",
+  "quality": "high",
+  "size": "1536x1024",
+  "usage": {
+    "input_tokens": 155,
+    "output_tokens": 5488,
+    "total_tokens": 5643,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 155
+    },
+    "output_tokens_details": {
+      "image_tokens": 5488,
+      "text_tokens": 0
+    }
+  },
+  "paths": [
+    "/Users/bingxu/Documents/BeijingMac/Sources/BeijingFushengjiApp/Resources/Events/service-agency.png"
+  ]
+}

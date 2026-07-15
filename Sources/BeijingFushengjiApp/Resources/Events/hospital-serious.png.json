@@ -1,0 +1,24 @@
+{
+  "request_id": "req_194dde27b56d43a58c155dade916bc99",
+  "created": 1784155545,
+  "background": "opaque",
+  "output_format": "png",
+  "quality": "high",
+  "size": "1536x1024",
+  "usage": {
+    "input_tokens": 1621,
+    "output_tokens": 5488,
+    "total_tokens": 7109,
+    "input_tokens_details": {
+      "image_tokens": 1536,
+      "text_tokens": 85
+    },
+    "output_tokens_details": {
+      "image_tokens": 5488,
+      "text_tokens": 0
+    }
+  },
+  "paths": [
+    "/Users/bingxu/Documents/BeijingMac/Sources/BeijingFushengjiApp/Resources/Events/hospital-serious.png"
+  ]
+}

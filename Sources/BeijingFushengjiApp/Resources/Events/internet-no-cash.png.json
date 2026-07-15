@@ -1,0 +1,24 @@
+{
+  "request_id": "req_d7786026dba04d55bbed4d1d958e1cc3",
+  "created": 1784156315,
+  "background": "opaque",
+  "output_format": "png",
+  "quality": "high",
+  "size": "1536x1024",
+  "usage": {
+    "input_tokens": 1628,
+    "output_tokens": 5488,
+    "total_tokens": 7116,
+    "input_tokens_details": {
+      "image_tokens": 1536,
+      "text_tokens": 92
+    },
+    "output_tokens_details": {
+      "image_tokens": 5488,
+      "text_tokens": 0
+    }
+  },
+  "paths": [
+    "/Users/bingxu/Documents/BeijingMac/Sources/BeijingFushengjiApp/Resources/Events/internet-no-cash.png"
+  ]
+}

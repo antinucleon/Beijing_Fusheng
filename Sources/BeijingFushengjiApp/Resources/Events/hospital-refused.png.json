@@ -1,0 +1,24 @@
+{
+  "request_id": "req_981a60123cc24df9b738dd8267042a1d",
+  "created": 1784156068,
+  "background": "opaque",
+  "output_format": "png",
+  "quality": "high",
+  "size": "1536x1024",
+  "usage": {
+    "input_tokens": 1620,
+    "output_tokens": 5488,
+    "total_tokens": 7108,
+    "input_tokens_details": {
+      "image_tokens": 1536,
+      "text_tokens": 84
+    },
+    "output_tokens_details": {
+      "image_tokens": 5488,
+      "text_tokens": 0
+    }
+  },
+  "paths": [
+    "/Users/bingxu/Documents/BeijingMac/Sources/BeijingFushengjiApp/Resources/Events/hospital-refused.png"
+  ]
+}

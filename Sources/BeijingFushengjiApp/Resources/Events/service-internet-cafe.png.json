@@ -1,0 +1,24 @@
+{
+  "request_id": "req_8f277fae5b6945a7a4c74e23cc6ea4df",
+  "created": 1784153981,
+  "background": "opaque",
+  "output_format": "png",
+  "quality": "high",
+  "size": "1536x1024",
+  "usage": {
+    "input_tokens": 160,
+    "output_tokens": 5488,
+    "total_tokens": 5648,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 160
+    },
+    "output_tokens_details": {
+      "image_tokens": 5488,
+      "text_tokens": 0
+    }
+  },
+  "paths": [
+    "/Users/bingxu/Documents/BeijingMac/Sources/BeijingFushengjiApp/Resources/Events/service-internet-cafe.png"
+  ]
+}
